@@ -1,0 +1,15 @@
+.top-trending-container{
+    background-color: black;
+    color: #ABBBBB;
+    cursor: pointer;
+
+    & h2{
+        margin-bottom: 20px;
+        font-family: 'Courier New', Courier,;
+    }
+
+}
+.movie-card img:hover {
+  transform: scale(0.95) rotate(-1deg);
+  filter: brightness(0.9);
+}

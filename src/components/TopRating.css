@@ -1,0 +1,11 @@
+.top-rating-container{
+    background-color: black;
+    color: #ABBBBB;
+    cursor: pointer;
+
+    & h2{
+        margin-bottom: 20px;
+        font-family: 'Courier New', Courier,;
+    }
+
+}

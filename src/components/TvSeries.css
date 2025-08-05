@@ -1,0 +1,11 @@
+.tv-series-container{
+    background-color: black;
+    color: #ABBBBB;
+    cursor: pointer;
+
+    & h2{
+        font-family: 'Courier New', Courier,;
+        margin-bottom: 20px;
+    }
+
+}
